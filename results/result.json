@@ -1,0 +1,17 @@
+{
+ "name": "dgen_sdxl",
+ "group": "GEN2",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "follows prompts",
+ "metric": "CLIP margin",
+ "value": 0.1354,
+ "chance": 0.0,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.081,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-16 07:16",
+ "notes": "stabilityai/stable-diffusion-xl-base-1.0; 8 prompts"
+}
